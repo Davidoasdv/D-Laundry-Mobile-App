@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "592820150861",
+    "firebase_url": "https://dlaundry-app-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dlaundry-app",
+    "storage_bucket": "dlaundry-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592820150861:android:d326de4bf1193bfc37b204",
+        "android_client_info": {
+          "package_name": "com.dlaundry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1RbNacRWb8PmnvZHRfxnp5WHY2hY-4_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

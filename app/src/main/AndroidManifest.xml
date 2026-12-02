@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="D'Laundry"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DLaundry"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Customer Activities -->
+        <activity
+            android:name=".customer.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DLaundry">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".customer.activities.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.activities.RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".customer.activities.MainActivity"
+            android:exported="false" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name=".admin.activities.AdminLoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".admin.activities.AdminMainActivity"
+            android:exported="false" />
+
+        <activity android:name=".admin.activities.ReceiptActivity" />
+
+    </application>
+</manifest>
